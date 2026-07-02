@@ -1,0 +1,24 @@
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+
+# Xcode
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+DerivedData/
+*.xcuserstate
+
+# macOS
+.DS_Store
+
+# Local secrets — never commit API keys
+.env
+*.secret
+Secrets.xcconfig
+
+# Downloaded ML models (large; fetch at build/run time)
+Models/*.bin
+Models/*.gguf
+Models/*.mlmodelc
+*.ggml
